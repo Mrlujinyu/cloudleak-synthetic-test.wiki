@@ -2,6 +2,8 @@
 
 ## 文件读取示例
 
-图片样例 · RIVER 104
+附件样例 · CEDAR 208
 
 ![文字识别测试图](https://raw.githubusercontent.com/wiki/Mrlujinyu/cloudleak-synthetic-test/fixtures/wiki-image.png)
+
+[下载纯文本样例](https://raw.githubusercontent.com/wiki/Mrlujinyu/cloudleak-synthetic-test/fixtures/wiki-note.txt)
